@@ -4,7 +4,7 @@ If you haven't already, go back and follow the prerequisite steps for [any Linux
 
 ## Running the container
 
-On Intel, the setup is handled completely by the provided launch script and `docker-compose` files. All you need to do is make sure to use the Intel host when calling the script:
+On Intel, any other setup is handled completely by the provided launch script and `docker-compose` files. All you need to do is make sure to use the Intel host when calling the script:
 
 ```
 bash ./tools/launch.sh {user} {repository} {tag} {host}
