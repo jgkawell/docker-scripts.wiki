@@ -35,10 +35,14 @@ Once that is installed, we still need to set the default docker runtime to `nvid
 
 ## Running the container
 
-Once that is installed, you should be able to simply source the setup script provided in this repository (this sets the `XAUTH` environment variable) and then use `docker-compose` to launch your container:
+Once all that is done, you can start a container using the provided launch script:
 
 ```
-touch /tmp/.docker.xauth
-source ./tools/linux/setup_xauth.sh
-docker-compose -f nvidia.docker-compose up
+bash ./tools/launch.sh {user} {repository} {tag} {host}
+```
+
+Make sure to use the user, repository, tag, and host that you would like. For example, using the image built with the Dockerfile in this repository on a *Linux computer running Nvidia graphics* would look like this:
+
+```
+bash ./tools/launch.sh jgkawell x11 base nvidia
 ```
