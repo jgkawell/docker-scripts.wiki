@@ -1,6 +1,6 @@
 ## Setup
 
-If you haven't already, go back and follow the prerequisite steps for [any Linux host](./hardware-acceleration-linux.md) then come back here.
+If you haven't already, go back and follow the prerequisite steps for [any Linux host](https://github.com/jgkawell/docker-scripts/wiki/Linux-Host-(Generic)) then come back here.
 
 ## Running the container
 
