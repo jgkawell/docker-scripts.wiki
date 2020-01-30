@@ -2,6 +2,8 @@
 
 Below are links to helpful documentation on this repository.
 
-- [Hardware acceleration on Linux host](./hardware-acceleration-linux.md)
-  - [Nvidia graphics](https://github.com/jgkawell/docker-scripts/wiki/Setting-up-hardware-acceleration-on-a-Linux-host-with-Nvidia-GPU)
-  - [Intel graphics](https://github.com/jgkawell/docker-scripts/wiki/Setting-up-hardware-acceleration-on-a-Linux-host-with-an-Intel-GPU)
+- [Linux Host (Generic)](https://github.com/jgkawell/docker-scripts/wiki/Linux-Host-(Generic))
+
+- [Linux Host (Intel GPU)](https://github.com/jgkawell/docker-scripts/wiki/Linux-Host-(Intel))
+
+- [Linux Host (Nvidia GPU)](https://github.com/jgkawell/docker-scripts/wiki/Linux-Host-(Nvidia))
