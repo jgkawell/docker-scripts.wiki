@@ -12,12 +12,12 @@ xhost +local:root # SEE SECURITY NOTE BELOW
 
 ## System specific instructions
 
-1) [Intel integrated GPU](https://github.com/jgkawell/docker-scripts/wiki/Setting-up-hardware-acceleration-on-a-Linux-host-with-Nvidia-GPU)
-2) [Nvidia dedicated GPU](https://github.com/jgkawell/docker-scripts/wiki/Setting-up-hardware-acceleration-on-a-Linux-host-with-Nvidia-GPU)
+1) [Intel integrated GPU](https://github.com/jgkawell/docker-scripts/wiki/Linux-Host-(Intel))
+2) [Nvidia dedicated GPU](https://github.com/jgkawell/docker-scripts/wiki/Linux-Host-(Nvidia))
 
 ### Security Notice
 
-Note that setting the `xhost` privilages in this way is not very secure since it opens up your system for being compromised. You can fix this by following the suggestions on [the ROS wiki about GUI applications in Docker](http://wiki.ros.org/docker/Tutorials/GUI). These alternative methods though are fairly complicated to set up and so are not addressed here. An easy way to close the security hole with this method is simply to run the below command whenever you are done with your work in the container:
+Note that setting the `xhost` privileges in this way is not very secure since it opens up your system for being compromised. You can fix this by following the suggestions on [the ROS wiki about GUI applications in Docker](http://wiki.ros.org/docker/Tutorials/GUI). These alternative methods though are fairly complicated to set up and so are not addressed here. An easy way to close the security hole with this method is simply to run the below command whenever you are done with your work in the container:
 
 ```
 xhost -local:root
