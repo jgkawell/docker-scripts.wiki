@@ -10,7 +10,7 @@ Other distros, GPUs, and drivers may also work, but your milage may vary.
 
 ## Setup
 
-If you haven't already, go back and follow the prerequisite steps for [any Linux host](./hardware-acceleration-linux.md) then come back here.
+If you haven't already, go back and follow the prerequisite steps for [any Linux host](https://github.com/jgkawell/docker-scripts/wiki/Linux-Host-(Generic)) then come back here.
 
 To leverage our Nvidia GPU, we need the `nvidia-docker2` package to handle the acceleration component. If you haven't already, make sure to setup your repository by following the instructions [here](https://nvidia.github.io/nvidia-docker/). Once that is done, you can simply use `apt` to install the package and then force the engine to restart:
 
